@@ -1,21 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
-<title id="t">الحسون | EL HASSOUN</title>
-<desc id="d">أيقونة مبسطة لطائر الحسون بألوان الأزرق والفضي والذهبي</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">الحسون | EL HASSOUN</title>
+<desc id="desc">طائر حسون بتفاصيل أنيقة داخل شارة زرقاء بإطارين ذهبي وفضي</desc>
 <defs>
-  <linearGradient id="b" x2="1" y2="1"><stop stop-color="#245f98"/><stop offset="1" stop-color="#0b2443"/></linearGradient>
-  <linearGradient id="g" x2="0" y2="1"><stop stop-color="#f4d27e"/><stop offset="1" stop-color="#c48a35"/></linearGradient>
+  <radialGradient id="navy" cx="42%" cy="35%" r="75%"><stop stop-color="#1d5794"/><stop offset=".55" stop-color="#0c2d55"/><stop offset="1" stop-color="#06172e"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b0"/><stop offset=".28" stop-color="#d9a63e"/><stop offset=".58" stop-color="#fff0a5"/><stop offset="1" stop-color="#9c641c"/></linearGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#aebdca"/><stop offset=".72" stop-color="#f5f8fb"/><stop offset="1" stop-color="#718394"/></linearGradient>
+  <linearGradient id="feather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6e4c4"/><stop offset=".55" stop-color="#c49a65"/><stop offset="1" stop-color="#76502f"/></linearGradient>
+  <clipPath id="inner"><circle cx="256" cy="256" r="222"/></clipPath>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
 </defs>
-<circle cx="64" cy="64" r="61" fill="url(#b)"/>
-<circle cx="64" cy="64" r="56" fill="none" stroke="#dce6ef" stroke-width="2.5"/>
-<!-- compact goldfinch silhouette -->
-<path d="M23 82c8-20 25-34 47-36 14-1 26 5 34 17-13-4-22-1-31 9-13 14-29 20-50 10z" fill="url(#g)"/>
-<path d="M35 79c13-15 28-23 43-23 9 0 16 4 22 11-13-2-21 5-30 12-11 9-22 10-35 0z" fill="#f2f5f7"/>
-<path d="M63 49c-1-15 8-26 22-27 13-1 22 8 21 20-1 11-10 19-22 19z" fill="#111c2b"/>
-<path d="M68 27c6-10 17-14 27-9 7 4 10 10 9 18-10-6-21-7-36-9z" fill="#d94138"/>
-<path d="M101 43l18 7-19 6z" fill="#f0c45f"/>
-<circle cx="94" cy="36" r="3.2" fill="#fff"/>
-<circle cx="95" cy="36" r="1.6" fill="#101820"/>
-<path d="M25 78L13 93l24-5z" fill="#111c2b"/>
-<path d="M53 91l-3 12m30-17 4 17" stroke="#e7c16f" stroke-width="4" stroke-linecap="round"/>
-<path d="M35 106c20 7 40 7 59 0" fill="none" stroke="#dce6ef" stroke-width="3" stroke-linecap="round"/>
+<circle cx="256" cy="256" r="250" fill="#020a15"/>
+<circle cx="256" cy="256" r="244" fill="url(#gold)"/>
+<circle cx="256" cy="256" r="232" fill="url(#silver)"/>
+<circle cx="256" cy="256" r="222" fill="url(#navy)"/>
+<g clip-path="url(#inner)">
+  <path d="M52 198C135 92 310 52 456 126" fill="none" stroke="#f8d77e" stroke-width="5" opacity=".85"/>
+  <path d="M34 338C114 440 317 477 465 365" fill="none" stroke="#d5e0e9" stroke-width="4" opacity=".8"/>
+  <ellipse cx="253" cy="372" rx="153" ry="28" fill="#000" opacity=".32" filter="url(#shadow)"/>
+  <!-- flowering branch -->
+  <path d="M108 438C204 392 296 371 425 325" fill="none" stroke="#80552c" stroke-width="18" stroke-linecap="round"/>
+  <path d="M203 400c-30-54-66-63-91-48 17 38 48 58 91 48zm127-38c21-54 57-66 84-48-13 40-41 61-84 48z" fill="#54834b" stroke="#a5c477" stroke-width="4"/>
+  <path d="M145 417c-7-36-30-52-54-48 8 28 27 44 54 48z" fill="#78a65b"/>
+  <!-- bird tail and body -->
+  <path d="M176 325c-65 55-103 102-116 142 65-12 122-42 169-91z" fill="#101b2a" stroke="#d7e0e7" stroke-width="5"/>
+  <path d="M184 337c-39 43-68 75-89 111 40-14 79-38 117-73z" fill="#f2c63e"/>
+  <path d="M160 285c19-82 105-135 190-111 61 17 96 75 76 135-18 54-81 94-157 93-76-1-126-46-109-117z" fill="url(#feather)" stroke="#ead6b7" stroke-width="5"/>
+  <path d="M184 286c37-64 105-94 171-74 35 11 58 35 66 64-42-18-75-10-109 14-40 29-78 38-128-4z" fill="#f6ead8"/>
+  <path d="M207 300c52-48 113-69 174-47-29 12-47 30-73 52-37 31-72 38-101-5z" fill="#161f2b"/>
+  <path d="M254 305c40-21 83-26 128-10-35 30-78 43-124 36z" fill="#f1c83f"/>
+  <!-- wing feather details -->
+  <path d="M208 317c49-39 100-57 153-48M218 333c45-30 86-42 128-39M232 348c35-19 67-27 100-27" fill="none" stroke="#f8f5ec" stroke-width="8" stroke-linecap="round"/>
+  <path d="M260 222c-13-54 16-99 68-104 48-5 79 27 73 69-5 39-40 67-82 67z" fill="#121a25"/>
+  <path d="M284 143c22-33 61-43 91-24 22 14 30 37 22 62-30-22-66-27-113-19z" fill="#d83432"/>
+  <path d="M287 165c-3-20 6-38 23-48 12 16 16 34 9 52-9 19-24 28-43 25z" fill="#f1eee6"/>
+  <path d="M353 187c18-20 44-23 64-9 17 13 22 33 11 51-18 25-53 29-76 8-14-13-14-34 1-50z" fill="#d92f32"/>
+  <path d="M409 207l68 22-67 20c-16-8-20-29-1-42z" fill="#e8d7b7" stroke="#9e835d" stroke-width="3"/>
+  <circle cx="393" cy="185" r="12" fill="#050b12"/>
+  <circle cx="396" cy="181" r="4" fill="#fff"/>
+  <!-- legs and feet -->
+  <path d="M286 383l-4 37m66-43 8 35" stroke="#b66c45" stroke-width="9" stroke-linecap="round"/>
+  <path d="M268 420l-18 8m18-8 17 5m55-13-17 13m17-13 18 5" stroke="#c17c50" stroke-width="7" stroke-linecap="round"/>
+  <!-- blossoms -->
+  <g fill="#fff" stroke="#dce6e9" stroke-width="3">
+    <g transform="translate(408 330)"><ellipse cy="-20" rx="13" ry="24"/><ellipse cx="19" cy="-6" rx="13" ry="24" transform="rotate(65 19 -6)"/><ellipse cx="12" cy="17" rx="13" ry="24" transform="rotate(135 12 17)"/><ellipse cx="-13" cy="17" rx="13" ry="24" transform="rotate(220 -13 17)"/><ellipse cx="-20" cy="-6" rx="13" ry="24" transform="rotate(290 -20 -6)"/><circle r="9" fill="#e7b94d"/></g>
+    <g transform="translate(130 385) scale(.72)"><ellipse cy="-20" rx="13" ry="24"/><ellipse cx="19" cy="-6" rx="13" ry="24" transform="rotate(65 19 -6)"/><ellipse cx="12" cy="17" rx="13" ry="24" transform="rotate(135 12 17)"/><ellipse cx="-13" cy="17" rx="13" ry="24" transform="rotate(220 -13 17)"/><ellipse cx="-20" cy="-6" rx="13" ry="24" transform="rotate(290 -20 -6)"/><circle r="9" fill="#e7b94d"/></g>
+  </g>
+</g>
+<circle cx="256" cy="256" r="222" fill="none" stroke="#061a32" stroke-width="4"/>
 </svg>
