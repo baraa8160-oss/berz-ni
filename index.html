@@ -103,11 +103,7 @@ footer{margin-top:55px;background:#0d2441;color:#d8e4f1;padding:30px 22px}.foot{
 <script type="module" src="./firebase.js"></script>
 <script type="module" src="./listing-actions.js"></script>
 <script>
-const starter=[
-{title:"دراجة هوائية بحالة جيدة",kind:"sale",price:"45,000 دج",wilaya:"سطيف",icon:"🚲"},
-{title:"أبحث عن مقايضة هاتف بهاتف",kind:"exchange",price:"مقايضة حسب الاتفاق",wilaya:"برج بوعريريج",icon:"📱"},
-{title:"فائض مخزون قطع بلاستيكية",kind:"business",price:"اتصال للتفاوض",wilaya:"قسنطينة",icon:"🏭"},
-{title:"أثاث منزلي مستعمل",kind:"sale",price:"12,000 دج",wilaya:"باتنة",icon:"🛋️"}];
+const starter=[];
 let authMode="login",currentUser=null,remoteListings=[];let listingCursor=null,moreListingsAvailable=false,loadingMoreListings=false,loadingAllListings=false,hasLoadedMoreListings=false;
 let activeFilter="all",activeWilayaFilter="",showFavoritesOnly=false,favoriteIds=[];try{favoriteIds=JSON.parse(localStorage.getItem("berzni_favorites")||"[]");if(!Array.isArray(favoriteIds))favoriteIds=[]}catch(e){favoriteIds=[]}let listings=[];try{listings=JSON.parse(localStorage.getItem("berzni_demo_listings")||"[]")}catch(e){listings=[]}
 function allListings(){return [...remoteListings,...listings,...starter]}
