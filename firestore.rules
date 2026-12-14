@@ -16,6 +16,11 @@ service cloud.firestore {
         && value.matches('^https://res\\.cloudinary\\.com/wiq0fgyr/image/upload/.*$');
     }
 
+    function validCloudinaryVideoUrl(value) {
+      return value is string
+        && value.matches('^https://res\\.cloudinary\\.com/wiq0fgyr/video/upload/.*$');
+    }
+
     function validListing(data) {
       return data.keys().hasAll([
         'ownerUid', 'createdAt', 'ownerName', 'whatsapp',
@@ -24,7 +29,7 @@ service cloud.firestore {
       && data.keys().hasOnly([
         'ownerUid', 'createdAt', 'ownerName', 'whatsapp',
         'title', 'kind', 'price', 'wilaya', 'description', 'icon',
-        'views'
+        'views', 'videoUrl', 'videoDuration' 'views'
       ])
       && data.ownerUid is string
       && data.createdAt is timestamp
@@ -49,7 +54,10 @@ service cloud.firestore {
       && data.icon.size() <= 2000
       && (!data.icon.matches('^https?://.*') || validCloudinaryImageUrl(data.icon))
       && (!('views' in data) ||
-        (data.views is int && data.views >= 0));
+        (data.views is int && data.views >= 0))
+      && (!('videoUrl' in data) || validCloudinaryVideoUrl(data.videoUrl))
+      && (!('videoDuration' in data) ||
+        (data.videoDuration is int && data.videoDuration > 0 && data.videoDuration <= 20));
     }
 
     function validProfile(data) {
