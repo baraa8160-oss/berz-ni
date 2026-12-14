@@ -74,7 +74,7 @@ window.berzniFirebase = {
     if (!auth.currentUser) throw new Error("يجب تسجيل الدخول أولاً.");
     if (!["video/mp4", "video/webm", "video/quicktime"].includes(file.type) || file.size > 25 * 1024 * 1024) throw new Error("صيغة الفيديو أو حجمه غير مقبول.");
     const url = URL.createObjectURL(file); try { const duration = await new Promise((resolve, reject) => { const v = document.createElement("video"); v.preload = "metadata"; v.onloadedmetadata = () => resolve(v.duration); v.onerror = () => reject(new Error("تعذر قراءة الفيديو.")); v.src = url; }); if (!Number.isFinite(duration) || duration > 20) throw new Error("مدة الفيديو يجب ألا تتجاوز 20 ثانية."); } finally { URL.revokeObjectURL(url); }
-    const data = new FormData(); data.append("file", file); data.append("upload_preset", "berzni_upload"); const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 90000);
+    const data = new FormData(); data.append("file", file); data.append("upload_preset", "berzni_video"); const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 90000);
     try { const response = await fetch("https://api.cloudinary.com/v1_1/wiq0fgyr/video/upload", { method: "POST", body: data, signal: ctl.signal }); const result = await response.json(); if (!response.ok || !result.secure_url) throw new Error(result.error?.message || "رفض Cloudinary رفع الفيديو؛ تحقق من إعداد upload preset للسماح بالفيديو."); return result.secure_url; } catch (error) { if (error.name === "AbortError") throw new Error("انتهت مهلة رفع الفيديو."); throw error; } finally { clearTimeout(timer); }
   },
   createAccount: (email, password) => createUserWithEmailAndPassword(auth, email, password),
